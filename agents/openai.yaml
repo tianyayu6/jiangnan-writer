@@ -1,0 +1,4 @@
+interface:
+  display_name: "江南作品高层叙事工坊"
+  short_description: "创作校园、幻想、史诗、武侠、科幻与回望散文"
+  default_prompt: "Use $jiangnan-writer to turn my idea into an original Chinese story with the right genre mode and earned emotion."
